@@ -1,0 +1,20 @@
+{
+  "id": "SampledConvolutionSupportKit",
+  "kind": "lean",
+  "stage": "harmonic",
+  "summary": "Truncate a weighted convolution on an arithmetic progression using separate support endpoints and scales. Compact support alone gives finitely many nonzero samples.",
+  "path": "lean/GoldbachCircleToolkit/SampledConvolutionSupportKit.lean",
+  "import": "GoldbachCircleToolkit.SampledConvolutionSupportKit",
+  "imports": ["Mathlib"],
+  "symbols": [
+    "GoldbachCircleToolkit.SampledConvolution.value",
+    "GoldbachCircleToolkit.SampledConvolution.output_le",
+    "GoldbachCircleToolkit.SampledConvolution.index_le",
+    "GoldbachCircleToolkit.SampledConvolution.tsum_eq_cutoff",
+    "GoldbachCircleToolkit.SampledConvolution.finite_support"
+  ],
+  "references": [
+    "lean/Examples/SampledConvolutionSupportKitDemo.lean",
+    "docs/attribution.d/SampledConvolutionSupportKit.md"
+  ]
+}
